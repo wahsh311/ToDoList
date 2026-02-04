@@ -28,6 +28,9 @@ class NewTaskModalView: UIView {
         
     }
     
+    
+    // hello validation
+    
    
     required init?(coder: NSCoder) {
         super.init(coder: coder)
