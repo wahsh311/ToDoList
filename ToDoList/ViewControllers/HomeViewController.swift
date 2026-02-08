@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ViewController: UIViewController {
+class HomeViewController: UIViewController {
     
     @IBOutlet weak var titleView: UIView!
     
@@ -92,7 +92,7 @@ class ViewController: UIViewController {
 
 
 
-extension ViewController: UITableViewDataSource {
+extension HomeViewController: UITableViewDataSource {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         tasks.count
     }
@@ -138,7 +138,7 @@ extension ViewController: UITableViewDataSource {
 }
 
 
-extension ViewController: TaskTableViewCellDelegate {
+extension HomeViewController: TaskTableViewCellDelegate {
     func editTask(id: String) {
         let task = tasks.first { task in
             task.id == id
